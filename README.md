@@ -6,8 +6,8 @@ Personal portfolio website hosted on GitHub Pages.
 
 ## About
 
-Data Analyst & QA Automation Engineer with 6+ years of experience in banking and SaaS domains.  
-Skills: SQL · Python · Power BI · Pandas · NumPy · Selenium · MySQL · Excel
+Data Analyst with 6+ years of experience in data validation, KPI auditing, and reporting across banking and SaaS.  
+Skills: SQL · Python · Power BI · pandas · Matplotlib · MySQL · Excel
 
 ## Tech Stack
 
